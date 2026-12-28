@@ -54,6 +54,7 @@ php artisan sail:install
 | ユーザー名 | メールアドレス | パスワード |
 | :--- | :--- | :--- |
 | テストユーザー1 | `example1@example.com` | `p12345678` |
+| テストユーザー2 | `example2@example.com` | `p12345678` |
 
 ## 4. 実装した機能の一覧
 
